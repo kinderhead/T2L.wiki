@@ -2,12 +2,13 @@
 First install and run the language. If you haven't already, look at the
 `README` or main wiki page.
 
-I recommend having prior knowledge with programming before trying this.
+I recommend having prior knowledge with programming before learning T2L.
 
 ## File types
 There are 3 file types:
 `.t2lc` files are files that are run, `.t2lm` files are files that are
-imported, and `.t2ll` files are library files (not supported yet.)
+imported, `.t2ll` files are library files (not supported yet),
+and `.t2lh` are header-like files for Java modules (also not supported yet.)
 
 ## Basics
 T2L is a dynamically typed language. It is possible to use statically
